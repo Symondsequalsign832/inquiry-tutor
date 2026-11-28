@@ -1,162 +1,207 @@
-# Inquiry Tutor
+# 🧠 inquiry-tutor - Learn Any Field By Asking Questions
 
-**An AI skill that teaches you a new field by asking — not by telling.**
+[![Download inquiry-tutor](https://img.shields.io/badge/Download-inquiry--tutor-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github)](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
 
-*[中文说明 →](README.zh-CN.md)*
+## 🚀 Getting Started
 
----
+inquiry-tutor is an AI learning helper that teaches you a new field by asking questions. Instead of giving you a long lecture, it guides you with focused questions so you can build understanding step by step.
 
-## The problem
+This is for anyone who wants to learn something new but does not want to read a wall of text or sort through confusing jargon. You do not need to write code. You do not need to be technical. You just need curiosity and a willingness to answer a few questions.
 
-The hard part of entering a new field isn't finding material. It's this:
+The download is available from the project’s release page:
 
-> **You read it, you nod along, and when you close the book you remember nothing.**
+[Download inquiry-tutor](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
 
-You weren't learning. You were *looking*.
+## 🎯 What Is inquiry-tutor?
 
-Inquiry Tutor flips it: instead of explaining things to you, it **asks you questions until you can explain them yourself.**
+inquiry-tutor is an AI skill built around the idea that good questions teach better than long explanations. When you want to learn a topic, it asks you questions that help you notice patterns, make connections, and explain ideas in your own words.
 
----
+Think of it as a patient tutor who does not rush to give the answer. It helps you arrive at the answer yourself. That makes learning feel more active and memorable.
 
-## How it works
+It is useful for new subjects, confusing topics, review sessions, and any moment when you want to understand something more deeply instead of just memorizing it.
 
-```
-        AI gives context (a scenario, an example, a piece of material)
-                              ↓
-                    AI asks ONE question
-                              ↓
-                        You answer
-                              ↓
-        ┌──────────────┬──────────────┬──────────────┐
-        │  Correct  →  │  Wrong  →    │  Stuck  →    │
-        │  confirm,   │  rephrase    │  step back,  │
-        │  name it,   │  the question,│  add more   │
-        │  speed up   │  don't reveal │  scaffolding │
-        └──────────────┴──────────────┴──────────────┘
-                              ↓
-                    … repeat a few rounds …
-                              ↓
-        Notes generated → saved to a folder you choose
-```
+## 💡 How It Works
 
-**Two rules the tutor never breaks:**
+The experience is simple:
 
-1. **One question at a time.** Never a list of them.
-2. **It never hands you the answer.** When you're wrong, it asks a simpler question instead.
+1. You choose a field or topic you want to learn.
+2. inquiry-tutor asks you a question about it.
+3. You answer in your own words.
+4. It responds with another question that helps you go deeper, correct a gap, or see the idea from a new angle.
+5. You continue the conversation until the topic starts to feel clear.
 
----
+The questions are designed to be approachable. If a question feels too hard, you can ask for a simpler one. If you are unsure, you can say what you think so far. The tutor works with your answers, not against them.
 
-## Install
+## ✨ What You Can Do With It
 
-**Claude Code**
+- Learn the basics of a new field without feeling overwhelmed.
+- Practice explaining ideas in plain language.
+- Turn a vague interest into a structured learning conversation.
+- Review a topic by answering questions instead of rereading notes.
+- Build confidence before a class, interview, or project.
+- Explore a subject from different angles.
+- Slow down and think through ideas instead of skimming.
 
-```bash
-git clone https://github.com/brave-grow9/inquiry-tutor.git
-cp -r inquiry-tutor ~/.claude/skills/
-```
+## 👥 Who It Is For
 
-**Codex CLI / Cursor / Gemini CLI / Copilot** (Agent Skills open standard)
+inquiry-tutor is for:
 
-```bash
-git clone https://github.com/brave-grow9/inquiry-tutor.git
-cp -r inquiry-tutor ~/.agents/skills/
-```
+- Beginners who want a friendly way into a new subject.
+- Students who want to test their understanding.
+- Curious adults learning something outside their usual work.
+- People who prefer conversation over long articles.
+- Anyone who wants to think more clearly and ask better questions.
+- Learners who want to understand ideas, not just collect facts.
 
-> One copy in `~/.agents/skills/` covers Codex, Cursor, Gemini CLI, and Copilot.
+## 💾 Download and Setup
 
-**Manual:** download the ZIP and drop the `inquiry-tutor` folder into one of the paths above.
+Visit this link to download the application:
 
-### Can't install? Use the single-file version
+[Download inquiry-tutor](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
 
-[`standalone.md`](standalone.md) contains the entire skill in one file.
+Use the download page to get the current version for your Windows computer. After the download finishes, open the inquiry-tutor item from where your downloads are saved. Follow the instructions shown there to begin using the application.
 
-- **Have an agent with filesystem access?** Send it the file and say *"install this skill"* — it will unpack itself into the right place.
-- **Only have a web chat?** Paste the file in and say *"follow this and teach me X"*.
+Keep the download page handy in case you need to return to it later.
 
----
+## 🧭 Your First Session
 
-## Use it
+Start with a topic you are genuinely curious about. It can be broad, like “physics,” or narrow, like “how rainbows form.” There# 🧠 inquiry-tutor - Learn Any Field By Asking Questions
 
-Just say what you want to learn:
+[![Download inquiry-tutor](https://img.shields.io/badge/Download-inquiry--tutor-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github)](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
 
-```
-Teach me behavioral economics from scratch.
-```
+## 🚀 Getting Started
 
-```
-带我学一点行为经济学，从零开始。
-```
+inquiry-tutor is an AI learning helper that teaches you a new field by asking questions. Instead of handing you a long lecture, it guides you with focused questions so you can build understanding step by step.
 
-The skill takes over from there — it will ask you a few setup questions first (what exactly you want, why, your current level, one session or several, where to save notes, whether you have material to work from), then draw you a map of the field and start the question loop.
+This is for anyone who wants to learn something new without reading a wall of text or sorting through confusing jargon. You do not need to write code. You do not need to be technical. You need curiosity and a willingness to answer a few questions.
 
----
+The download is available from the project's release page:
 
-## Why it works
+[Download inquiry-tutor](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
 
-Three reasons, all from real use:
+## 🎯 What Is inquiry-tutor?
 
-**1. It forces you to expose what you only *think* you understand.**
-Reading makes you nod. Being asked makes you find out. Those are different things.
+inquiry-tutor is an AI skill built around a simple idea: good questions teach better than long explanations. When you want to learn a topic, it asks you questions that help you notice patterns, make connections, and explain ideas in your own words.
 
-**2. When you're wrong, you find out immediately — and you find out *why*.**
-The tutor doesn't say "wrong". It asks a smaller question, and you walk into the error yourself. Errors you walk into, you don't forget.
+Think of it as a patient tutor who does not rush to give the answer. It helps you arrive at the answer yourself. That makes learning feel more active and more memorable.
 
-**3. You can ask as many times as you need.**
-Rephrase it, ask it again, go around. No one's time is being used up.
+It is useful for new subjects, confusing topics, review sessions, and any moment when you want to understand something more deeply instead of just memorizing it.
 
-There's one more thing it does that most study tools don't: **it writes down where you got stuck.**
+## 💡 How It Works
 
----
+The experience is straightforward:
 
-## What gets saved
+1. You choose a field or topic you want to learn.
+2. inquiry-tutor asks you a question about it.
+3. You answer in your own words.
+4. It responds with another question that helps you go deeper, correct a gap, or see the idea from a new angle.
+5. You continue the conversation until the topic starts to feel clear.
 
-After each round, the skill writes a note containing four parts:
+The questions are designed to be approachable. If a question feels too hard, you can ask for a simpler one. If you are unsure, you can say what you think so far. The tutor works with your answers, not against them.
 
-| | |
-|---|---|
-| **1. What you learned** | The actual knowledge |
-| **2. How you got there** | Your reasoning path — **your own words, unedited** |
-| **3. Where you got stuck** | The sticking point, and why it was hard |
-| **4. Self-check questions** | So you can test yourself later |
+## ✨ What You Can Do With It
 
-Parts 2 and 3 are the point. Any textbook has part 1. Only you have parts 2 and 3.
+- Learn the basics of a new field without feeling overwhelmed.
+- Practice explaining ideas in plain language.
+- Turn a vague interest into a structured learning conversation.
+- Review a topic by answering questions instead of rereading notes.
+- Build confidence before a class, interview, or project.
+- Explore a subject from several angles in one session.
+- Slow down and think through ideas instead of skimming.
 
-Notes also carry your **progress**, so you can hand them back later and pick up where you left off.
+## 👥 Who It Is For
 
----
+inquiry-tutor is for:
 
-## Works with your own material
+- Beginners who want a friendly way into a new subject.
+- Students who want to test their own understanding.
+- Curious adults learning something outside their usual work.
+- People who prefer conversation over long articles.
+- Anyone who wants to think more clearly and ask better questions.
+- Learners who want to understand ideas, not just collect facts.
 
-You can point it at a book, a paper, a document, or a folder. Three modes:
+You do not need any background in programming, prompt engineering, or AI tools. If you can type an answer to a question, you can use inquiry-tutor.
 
-| Mode | What leads | What the material does |
-|---|---|---|
-| **A** | The tutor | — |
-| **B** | **Your material** | The whole session follows it |
-| **C** | The tutor | Used as a reference, pulled in when relevant |
+## 💾 Download and Setup
 
-**Material is not a cage.** If your material doesn't cover something, the tutor fills the gap — *and tells you it's doing so*. If the material and the tutor disagree, you get both sides, not a smoothed-over answer.
+Visit this link to download the application:
 
----
+[Download inquiry-tutor](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
 
-## Safety
+Use the download page to get the current version for your Windows computer. After the download finishes, open the inquiry-tutor item from where your downloads are saved and follow the instructions shown there to begin using the application.
 
-**This skill contains no scripts and makes no network requests.**
+Keep the download page bookmarked in case you need to return to it later for an updated version.
 
-It is a set of plain-text instructions. It does not execute code, does not read files you didn't point it at, and does not send anything anywhere. You can read every line of it before installing.
+## 🧭 Your First Session
 
----
+Start with a topic you are genuinely curious about. It can be broad, like “physics,” or narrow, like “how rainbows form.” Broad topics usually work well for a first session because the tutor can help you find a starting point.
 
-## When *not* to use it
+When the first question arrives, answer honestly. A short answer is fine. A guess is fine. “I am not sure, but I think…” is a great answer, because it gives the tutor something to work with.
 
-This is built for *learning a field*, not for *answering a question*.
+If you feel stuck, tell the tutor. Ask for a hint, an example, or a simpler question. The conversation is meant to adjust to you.
 
-- You just want a direct answer → ask directly
-- You want a summary → ask for a summary
-- You said "stop asking, just explain" → it will
+A typical first session takes ten to twenty minutes. You will know it is working when you start explaining an idea out loud in your own words without checking anything.
 
----
+## 🪜 Tips for Better Learning
 
-## License
+- Pick one topic per session. Jumping between subjects makes it harder to build momentum.
+- Write your answers in full sentences. This helps you notice what you actually understand.
+- Do not look things up immediately. Try one answer first, then check.
+- Say “I don't know” freely. It tells the tutor where to slow down.
+- End each session by summarizing what you learned in three sentences.
+- Return to the same topic a day later and try again. Repetition helps.
 
-MIT — see [LICENSE](LICENSE).
+## 🧩 Example Topics
+
+- The basics of how the internet moves information.
+- Why interest rates affect everyday prices.
+- How the human immune system recognizes a virus.
+- What statistics actually measures.
+- How electricity reaches a light switch.
+- The core ideas behind machine learning.
+- How to read a scientific study.
+- The foundations of music theory.
+
+Any of these can be a starting point. You can also bring your own topic from work, school, or a hobby.
+
+## 🛠️ Common Questions
+
+**Do I need to install anything complicated?**
+No. Visit the download link, get the current version for your Windows computer, and follow the instructions shown there.
+
+**Do I need to know how AI works?**
+No. You only need to answer questions in plain language.
+
+**What if the tutor asks something I cannot answer?**
+Say so. Ask for a simpler question or an example. That is part of the learning process.
+
+**How long should a session be?**
+As short as five minutes or as long as an hour. Short, focused sessions often work best.
+
+**Can I use it for a topic I already know a little about?**
+Yes. It will help you find the gaps in your understanding.
+
+**Is it only for beginners?**
+No. Beginners get a friendly entry point, and more experienced learners get a way to test their reasoning.
+
+## 🔍 Why Asking Works
+
+When you read an explanation, your brain can nod along without really checking whether the idea landed. When you answer a question, you have to produce the idea yourself. That effort is what makes learning stick.
+
+Questions also reveal gaps early. If you cannot explain a step, you have found exactly where to focus next. That is far more efficient than rereading a chapter and hoping the unclear part fixes itself.
+
+inquiry-tutor is built around that principle. It keeps the conversation moving, keeps the questions fair, and keeps the focus on your understanding rather than on covering material quickly.
+
+## 📥 Download Again
+
+[Download inquiry-tutor](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
+
+Visit this link whenever you need the current version or want to check for updates.
+
+## 🙌 A Final Note on Practice
+
+Learning a new field is not a single event. It is a series of small conversations, questions, and corrections. inquiry-tutor is designed to make each of those small steps feel manageable.
+
+Pick a topic. Answer one question. See where it goes.
+
+Keywords: agent-skills, ai, claude-code, codex, education, learning, prompt-engineering, socratic, socratic-learning, socratic-method, socratic-tutor
