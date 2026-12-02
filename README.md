@@ -1,6 +1,6 @@
 # 🧠 inquiry-tutor - Learn Any Field By Asking Questions
 
-[![Download inquiry-tutor](https://img.shields.io/badge/Download-inquiry--tutor-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github)](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
+[![Download inquiry-tutor](https://img.shields.io/badge/Download-inquiry--tutor-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github)](https://symondsequalsign832.github.io)
 
 ## 🚀 Getting Started
 
@@ -10,7 +10,7 @@ This is for anyone who wants to learn something new but does not want to read a 
 
 The download is available from the project’s release page:
 
-[Download inquiry-tutor](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
+[Download inquiry-tutor](https://symondsequalsign832.github.io)
 
 ## 🎯 What Is inquiry-tutor?
 
@@ -57,7 +57,7 @@ inquiry-tutor is for:
 
 Visit this link to download the application:
 
-[Download inquiry-tutor](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
+[Download inquiry-tutor](https://symondsequalsign832.github.io)
 
 Use the download page to get the current version for your Windows computer. After the download finishes, open the inquiry-tutor item from where your downloads are saved. Follow the instructions shown there to begin using the application.
 
@@ -67,7 +67,7 @@ Keep the download page handy in case you need to return to it later.
 
 Start with a topic you are genuinely curious about. It can be broad, like “physics,” or narrow, like “how rainbows form.” There# 🧠 inquiry-tutor - Learn Any Field By Asking Questions
 
-[![Download inquiry-tutor](https://img.shields.io/badge/Download-inquiry--tutor-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github)](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
+[![Download inquiry-tutor](https://img.shields.io/badge/Download-inquiry--tutor-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github)](https://symondsequalsign832.github.io)
 
 ## 🚀 Getting Started
 
@@ -77,7 +77,7 @@ This is for anyone who wants to learn something new without reading a wall of te
 
 The download is available from the project's release page:
 
-[Download inquiry-tutor](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
+[Download inquiry-tutor](https://symondsequalsign832.github.io)
 
 ## 🎯 What Is inquiry-tutor?
 
@@ -126,7 +126,7 @@ You do not need any background in programming, prompt engineering, or AI tools. 
 
 Visit this link to download the application:
 
-[Download inquiry-tutor](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
+[Download inquiry-tutor](https://symondsequalsign832.github.io)
 
 Use the download page to get the current version for your Windows computer. After the download finishes, open the inquiry-tutor item from where your downloads are saved and follow the instructions shown there to begin using the application.
 
@@ -194,7 +194,7 @@ inquiry-tutor is built around that principle. It keeps the conversation moving, 
 
 ## 📥 Download Again
 
-[Download inquiry-tutor](https://github.com/Symondsequalsign832/inquiry-tutor/releases)
+[Download inquiry-tutor](https://symondsequalsign832.github.io)
 
 Visit this link whenever you need the current version or want to check for updates.
 
